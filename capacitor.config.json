@@ -10,7 +10,7 @@
     "allowNavigation": ["uabc.app", "www.uabc.app"]
   },
   "ios": {
-    "contentInset": "automatic",
+    "contentInset": "never",
     "preferredContentMode": "mobile",
     "scheme": "UABC App"
   },
@@ -24,8 +24,8 @@
       "splashImmersive": true
     },
     "StatusBar": {
-      "style": "LIGHT",
-      "backgroundColor": "#00723f"
+      "style": "DARK",
+      "backgroundColor": "#ffffff"
     }
   }
 }
