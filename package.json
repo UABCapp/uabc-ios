@@ -1,0 +1,24 @@
+{
+  "name": "uabc-ios",
+  "version": "0.1.0",
+  "private": true,
+  "description": "iOS student shell for UABC.app. Not an official UABC product.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UABCapp/uabc-ios.git"
+  },
+  "scripts": {
+    "copy": "cap copy ios",
+    "sync": "cap sync ios",
+    "open": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}

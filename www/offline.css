@@ -1,0 +1,75 @@
+:root {
+  --green: #00723f;
+  --text: #171717;
+  --muted: #525252;
+  --bg: #fafafa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 32px 24px;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+main {
+  width: min(100%, 360px);
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+}
+
+img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.note {
+  font-size: 13px;
+}
+
+button {
+  margin-top: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--green);
+  color: #fff;
+  font: 500 15px/1 inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+button:active {
+  transform: scale(0.98);
+}

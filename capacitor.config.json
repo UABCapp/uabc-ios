@@ -1,0 +1,31 @@
+{
+  "appId": "app.uabc.ios",
+  "appName": "UABC.app",
+  "webDir": "www",
+  "server": {
+    "url": "https://uabc.app",
+    "hostname": "uabc.app",
+    "iosScheme": "https",
+    "errorPath": "offline.html",
+    "allowNavigation": ["uabc.app", "www.uabc.app"]
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile",
+    "scheme": "UABC App"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1600,
+      "launchAutoHide": true,
+      "backgroundColor": "#00723f",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#00723f"
+    }
+  }
+}
